@@ -3,7 +3,7 @@
 # Category: Live Lab Problems
 # Question: Problem 2 (For loop with user input)
 # Score: 1/1 (4/4 Test Cases Passed)
-# Synced: Friday, November 27, 2026 at 11:37 AM
+# Synced: Friday, November 27, 2026 at 11:38 AM
 
 # Write your Python solution below
 num = int(input("Enter number N:"))

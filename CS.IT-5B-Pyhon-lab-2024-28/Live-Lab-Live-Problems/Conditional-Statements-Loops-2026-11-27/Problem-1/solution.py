@@ -3,7 +3,7 @@
 # Category: Live Lab Problems
 # Question: Problem 1 (For loop)
 # Score: 1/1 (4/4 Test Cases Passed)
-# Synced: Friday, November 27, 2026 at 11:25 AM
+# Synced: Friday, November 27, 2026 at 11:28 AM
 
 # Write your Python solution below
 for i in range(1, 11):
